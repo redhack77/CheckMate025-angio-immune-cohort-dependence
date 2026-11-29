@@ -1,0 +1,205 @@
+[
+  {
+    "path": "extended/analysis/outputs/Braun_scores.csv",
+    "category": "analysis_numeric",
+    "sha256": "8f5bc96b6aa70ea4496574d6a554db36c4ca0e9d7a6a4036b333c7d45309937a",
+    "bytes": 364926
+  },
+  {
+    "path": "extended/analysis/outputs/CM025_scores.csv",
+    "category": "analysis_numeric",
+    "sha256": "fcefdfd7adcd33bf3ae1a79596b6dfb2e017f02a517526b53de277a26b5dcd8a",
+    "bytes": 293014
+  },
+  {
+    "path": "extended/analysis/outputs/JAVELIN_scores.csv",
+    "category": "analysis_numeric",
+    "sha256": "4872a5da95b2e3732155956e2ec9edd9af78b57f5b9c9cdd7ea7916e99ea1305",
+    "bytes": 851370
+  },
+  {
+    "path": "extended/analysis/outputs/Q2_cases.json",
+    "category": "analysis_numeric",
+    "sha256": "8482730af205539a408eddbb333a12753bf8e67526f104a7ecebf579a36c1f12",
+    "bytes": 3020257
+  },
+  {
+    "path": "extended/analysis/outputs/Q2_summary.json",
+    "category": "analysis_numeric",
+    "sha256": "2b24a1882845373146dc2b60c039f82ee45508d84dac945f378c927e0c4c82db",
+    "bytes": 43237
+  },
+  {
+    "path": "extended/analysis/outputs/Q3_cases.json",
+    "category": "analysis_numeric",
+    "sha256": "b96907d7be119f486bf8e2e79b0d64346caacfb6af897091c24a2136a3919392",
+    "bytes": 1816534
+  },
+  {
+    "path": "extended/analysis/outputs/Q3_summary.json",
+    "category": "analysis_numeric",
+    "sha256": "7f8ac683d890b02a82357322294b8b1900bdc5a5824aec05c2e406a059df288e",
+    "bytes": 2656
+  },
+  {
+    "path": "extended/analysis/outputs/Q4_legacy_cases.json",
+    "category": "analysis_numeric",
+    "sha256": "d92373d78607e477a63902716892efd57ba979cc545fd2fe83b71039747da2cc",
+    "bytes": 1815962
+  },
+  {
+    "path": "extended/analysis/outputs/Q4_patients.csv",
+    "category": "analysis_numeric",
+    "sha256": "c7cacf8a3305515ce8fab8de786c117b4291327654d513e52ee99e48439d72b2",
+    "bytes": 158354
+  },
+  {
+    "path": "extended/analysis/outputs/Q4_summary.json",
+    "category": "analysis_numeric",
+    "sha256": "e4c4111f1effa59562a5f90c1a1e7774a1fcb249d45e1b28850711cfa7514c94",
+    "bytes": 193168
+  },
+  {
+    "path": "extended/analysis/outputs/Q5_cases.json",
+    "category": "analysis_numeric",
+    "sha256": "8dfd6df77ecac73441b39841c8acbc1ead16f19588f0e64e42b3e4c26c8852a0",
+    "bytes": 35976643
+  },
+  {
+    "path": "extended/analysis/outputs/Q5_summary.json",
+    "category": "analysis_numeric",
+    "sha256": "b64f0c136d6fc9431d9ac1955f0a7a34803fd4f2d8c117a7c54505f9fb30938a",
+    "bytes": 40093
+  },
+  {
+    "path": "extended/analysis/outputs/R_sessionInfo.txt",
+    "category": "analysis_numeric",
+    "sha256": "f6016796d31491d2c6b6c1b6eafad81613f349830feeaff6824310e90063f098",
+    "bytes": 570
+  },
+  {
+    "path": "extended/analysis/outputs/R_verification.csv",
+    "category": "analysis_numeric",
+    "sha256": "7cabb4a769a1c37525334bef0b4e20ba9191ca03e16ed60ce63ca45d7dfd2185",
+    "bytes": 68222
+  },
+  {
+    "path": "extended/analysis/outputs/case_counts.json",
+    "category": "analysis_numeric",
+    "sha256": "06f92c31952870d18ca0ce2ae6e30645e68dcd71d08686c4243d8f70bda2e88d",
+    "bytes": 292
+  },
+  {
+    "path": "extended/analysis/outputs/verify_cases.csv",
+    "category": "analysis_numeric",
+    "sha256": "a3364cba9608c2ac96af423e18b07f342b5e09f4988cd0d5f3fb56e520da5244",
+    "bytes": 17552317
+  },
+  {
+    "path": "extended/editorial/frequency/summary.json",
+    "category": "frequency_product",
+    "sha256": "a2c93f6e7065ca16770287d58dc6e03cbea41c6784fd215ffdc506f7b002f6fd",
+    "bytes": 7191
+  },
+  {
+    "path": "extended/editorial/frequency/summary_statistics.csv",
+    "category": "frequency_product",
+    "sha256": "b2c0dec2583c2704a1aed2dce614068fd0265eba8694964f38e5cbed822154da",
+    "bytes": 2157
+  },
+  {
+    "path": "extended/editorial/frequency/change_counts.csv",
+    "category": "frequency_product",
+    "sha256": "79996d6784273a416167a3362e82d2841e3b323cd1004f51b493f11b1b41675b",
+    "bytes": 336
+  },
+  {
+    "path": "extended/editorial/frequency/coverage_counts.csv",
+    "category": "frequency_product",
+    "sha256": "d3d05bccda84a0bb8c5683c4e57168c21f09b2f5fe165b02d289a85d98a11b88",
+    "bytes": 13042
+  },
+  {
+    "path": "extended/editorial/frequency/frequency_distribution.csv",
+    "category": "frequency_product",
+    "sha256": "ecf423d558b327f1160307eb6c45a8d19dde768f5eb6a87c6fe00499f8e3fcf5",
+    "bytes": 74600
+  },
+  {
+    "path": "extended/editorial/frequency/joint_counts.csv",
+    "category": "frequency_product",
+    "sha256": "50b1fa130f672a0d8ca887e75f7b276f96e8a6878e6dda0bb154aa4452edd785",
+    "bytes": 42346
+  },
+  {
+    "path": "extended/editorial/frequency/reconstructed_counts.csv",
+    "category": "frequency_product",
+    "sha256": "af490f3dfe7a12dcf674a51602e919afab46504c781de8b4b0fe32b102c02130",
+    "bytes": 29665
+  },
+  {
+    "path": "extended/editorial/frequency/R_verified_statistics.csv",
+    "category": "frequency_product",
+    "sha256": "5e02c2aff6aca813f6539b0678d9f33bad49d8791c814f2f7c942a29904c8288",
+    "bytes": 2128
+  },
+  {
+    "path": "extended/editorial/frequency/R_VERIFIED.txt",
+    "category": "frequency_product",
+    "sha256": "6c2e72cb342a7ba024936bee986e64a38ae8aaa5f5b9899a13086e5749e92aef",
+    "bytes": 718
+  },
+  {
+    "path": "extended/editorial/frequency/S5_Fig_frequency.png",
+    "category": "frequency_product",
+    "sha256": "d7cd42c922509318dc9ba916502d593ac03177b4892e8dc28a7f6cfc943f9fda",
+    "bytes": 184546
+  },
+  {
+    "path": "s1/reproducibility/analysis/figure1_transition.png",
+    "category": "figure",
+    "sha256": "6aaa6f23eed3d51d893cb0164ceac542b3fd9fb2f1b42f6297e4bb986c60370f",
+    "bytes": 127590
+  },
+  {
+    "path": "s1/reproducibility/analysis/figure2_subsets.png",
+    "category": "figure",
+    "sha256": "1223e96518a04249acbf60ee37a649ef2106731c4087ef77d7ea8341073b774a",
+    "bytes": 109308
+  },
+  {
+    "path": "s1/reproducibility/analysis/figure3_features.png",
+    "category": "figure",
+    "sha256": "5320f7871fb2c7cd3cf011ed6a3880a634c0db26e5f414e66521e547dde1c6d6",
+    "bytes": 221155
+  },
+  {
+    "path": "extended/supporting/S2_Fig_controls.png",
+    "category": "figure",
+    "sha256": "bbcaafd00d213027c903a43b0439f7296a158b8a92f7a5a4694bd83d1a61af02",
+    "bytes": 225044
+  },
+  {
+    "path": "extended/supporting/S3_Fig_patient_multiscale.png",
+    "category": "figure",
+    "sha256": "6f127619f56eefebaf9d22f5eb2c6d55a629040486a3c1728dc7c11d8b3b6eb5",
+    "bytes": 295810
+  },
+  {
+    "path": "extended/supporting/S4_Fig_references.png",
+    "category": "figure",
+    "sha256": "f6046323f46cc8d7a775591eecd5cddc429aeb115d1a197749b3d4319a9ad372",
+    "bytes": 303812
+  },
+  {
+    "path": "extended/editorial/frequency/S5_Fig_frequency.png",
+    "category": "figure",
+    "sha256": "d7cd42c922509318dc9ba916502d593ac03177b4892e8dc28a7f6cfc943f9fda",
+    "bytes": 184546
+  },
+  {
+    "path": "s1/reproducibility/analysis/results.json",
+    "category": "S1_summary",
+    "canonical_json_sha256": "799bdb1b3775d42d05457c4c05d778ab65943587be24c8a4f5a15ca288adc0fe"
+  }
+]

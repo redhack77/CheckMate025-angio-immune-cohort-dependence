@@ -1,0 +1,11 @@
+name: renal-fixed-score-reproduction
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.18
+  - numpy=2.4.6
+  - scipy=1.17.1
+  - r-base=4.5.3
+# Version specification, not a platform/build lockfile.
+# Existing Python and R runtimes were tested; this combined environment was not installed.
+# R must provide PNG/cairo. No contributed R packages are used.

@@ -1,0 +1,18 @@
+{
+  "analysis/verify_and_plot.R": "027f7344d5cbe7ab82746ff71c0fe429bc5fa0f271096d25816a06e76f4a5568",
+  "analysis/run.py": "5b182dd36f226d0be0c685ba23378967829691484978e7991047f3185b2fa30d",
+  "analysis/regenerate_labels.R": "48fa60c9c98834a963406c05f45352b2a5f33334bf2eb63f7e8fb3a3dffeaa9a",
+  "analysis/PROTOCOL.md": "fd2ae9fc007192162cf87c549f107ba5494709c30adcecdcdf016d809d3e07fb",
+  "renal-classifier-portability-v3/Javelin-Renal-Enrichment-and-Cluster-Results.txt": "d6a06c34f7f2304e8a7fd4b7a2501b78707a5419bbe516b9411eda65fb003d8f",
+  "renal-classifier-portability-v3/run.py": "cccd403872288c77a22bcac148a48ee48b43890e672dc7b43f1db684d2e1e4e8",
+  "renal-classifier-portability-v3/Enrichment-Angio-Immune-Clusters-Braun.txt": "615d55b5c42caa2e010af3532b07b388d833ff040e00b92a13b483858f5f6398",
+  "renal-classifier-portability-v3/PROTOCOL.md": "5d4dfadd020331ed3fc4a424861edda096eecd56b97fc37c3e33ff4a1204c512",
+  "renal-portability-followup-v4/clinical_bridge_input.csv": "ee2df8816b424d28a5dfc71f75a9cc3fae4f17bf5818f0ab32a9061178a97a83",
+  "renal-portability-followup-v4/run.py": "b41925d40544df7f8440b3740a10550a047b23bad77c3d13727ccdd39f34db00",
+  "renal-portability-followup-v4/bridge.R": "0215b54aff9c6ebbb33ff621d3ba5936889618e5758e725a68cf9d370b1cbc4d",
+  "renal-portability-followup-v4/verify.R": "00656b969e3b27643c560c52f3fad9e73018d0c34b955957e5a8972cd2b87fb9",
+  "renal-portability-followup-v4/PROTOCOL.md": "88033023df5e051c878b5d0763259e2d147c01414c51cfe2d7d28fe8a0d5925d",
+  "run_all.py": "4f08120974d8154631cc73cf1277f4fc73cb259f5ac9e4ff5cf3e4def67424b0",
+  "export_supporting.py": "bf3c357cb6a3030c7b4dcda259e2480e1b6ded3a92d67b28f00480ee3cbf6e75",
+  "verify_supporting.R": "6e744880fcd9f4536781e539d9c694d0c81f09e4b0fc6f4291c7dd686af6dcc5"
+}

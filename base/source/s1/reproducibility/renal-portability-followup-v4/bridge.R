@@ -1,0 +1,7 @@
+args <- commandArgs(trailingOnly=TRUE)
+p <- if(length(args)) args[1] else getwd()
+x <- read.csv(file.path(p,'clinical_bridge_input.csv'),check.names=FALSE,stringsAsFactors=FALSE)
+x$R_make_names <- make.names(x$RNA_ID,unique=FALSE)
+stopifnot(!anyDuplicated(x$RNA_ID),!anyDuplicated(x$R_make_names))
+write.csv(x,file.path(p,'clinical_bridge_R.csv'),row.names=FALSE)
+cat('Unique original and R make.names identifiers:',nrow(x),'\n')

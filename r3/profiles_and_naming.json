@@ -1,0 +1,197 @@
+{
+  "date": "2026-11-25",
+  "source_Braun_sha256": "615d55b5c42caa2e010af3532b07b388d833ff040e00b92a13b483858f5f6398",
+  "profiles": {
+    "dynamic_counts_original_rows_restricted_columns": [
+      [
+        80,
+        3,
+        0
+      ],
+      [
+        28,
+        42,
+        24
+      ],
+      [
+        0,
+        1,
+        72
+      ]
+    ],
+    "groups": {
+      "C3_entrants": {
+        "n": 24,
+        "scores": {
+          "AngiogenesisSignature": {
+            "q1": -0.1507575903,
+            "median": 0.0595771395,
+            "q3": 0.204674399
+          },
+          "HALLMARK_ANGIOGENESIS": {
+            "q1": -0.3768310105,
+            "median": 0.0361657485,
+            "q3": 0.1094315237
+          },
+          "GO_T_CELL_ACTIVATION": {
+            "q1": -0.0508599383,
+            "median": 0.0812209815,
+            "q3": 0.2205575683
+          }
+        }
+      },
+      "C3_retained": {
+        "n": 72,
+        "scores": {
+          "AngiogenesisSignature": {
+            "q1": -0.4081730005,
+            "median": -0.1955240045,
+            "q3": 0.0707442665
+          },
+          "HALLMARK_ANGIOGENESIS": {
+            "q1": -0.2673992813,
+            "median": -0.0513154525,
+            "q3": 0.1144503227
+          },
+          "GO_T_CELL_ACTIVATION": {
+            "q1": 0.1055794157,
+            "median": 0.2034443325,
+            "q3": 0.3221964765
+          }
+        }
+      },
+      "C2_inherited": {
+        "n": 94,
+        "scores": {
+          "AngiogenesisSignature": {
+            "q1": -0.2611578588,
+            "median": 0.0354707065,
+            "q3": 0.2400002793
+          },
+          "HALLMARK_ANGIOGENESIS": {
+            "q1": -0.2477753327,
+            "median": 0.0272228235,
+            "q3": 0.1911376593
+          },
+          "GO_T_CELL_ACTIVATION": {
+            "q1": -0.174140025,
+            "median": 0.0094622275,
+            "q3": 0.1468715685
+          }
+        }
+      },
+      "C2_restricted": {
+        "n": 46,
+        "scores": {
+          "AngiogenesisSignature": {
+            "q1": -0.3335277133,
+            "median": -0.0086250655,
+            "q3": 0.3052084
+          },
+          "HALLMARK_ANGIOGENESIS": {
+            "q1": -0.2385602663,
+            "median": 0.067682769,
+            "q3": 0.2303082255
+          },
+          "GO_T_CELL_ACTIVATION": {
+            "q1": -0.1620758643,
+            "median": 0.004432801,
+            "q3": 0.1343399573
+          }
+        }
+      }
+    },
+    "c3_centered_mean_correlation": {
+      "original_n": 73,
+      "restricted_n": 96,
+      "shared_n": 72,
+      "observed_r": 0.9829480876,
+      "weighted_shared_mean_self_product": 0.8940117125,
+      "remaining_normalized_cross_products": 0.0889363751
+    },
+    "quantiles": "Linear interpolation, h=(n-1)*p, equivalent to R type 7"
+  },
+  "reference_naming": [
+    {
+      "collection": "Braun",
+      "reference": 0,
+      "n": 63,
+      "disagreements_reference_local": 8,
+      "disagreements_archived": 8,
+      "different_query_agreement_status": 0,
+      "different_reference_change_count": 0
+    },
+    {
+      "collection": "Braun",
+      "reference": 1,
+      "n": 63,
+      "disagreements_reference_local": 8,
+      "disagreements_archived": 8,
+      "different_query_agreement_status": 0,
+      "different_reference_change_count": 0
+    },
+    {
+      "collection": "Braun",
+      "reference": 2,
+      "n": 63,
+      "disagreements_reference_local": 11,
+      "disagreements_archived": 11,
+      "different_query_agreement_status": 0,
+      "different_reference_change_count": 0
+    },
+    {
+      "collection": "CM025",
+      "reference": 0,
+      "n": 50,
+      "disagreements_reference_local": 10,
+      "disagreements_archived": 10,
+      "different_query_agreement_status": 0,
+      "different_reference_change_count": 0
+    },
+    {
+      "collection": "CM025",
+      "reference": 1,
+      "n": 50,
+      "disagreements_reference_local": 6,
+      "disagreements_archived": 6,
+      "different_query_agreement_status": 0,
+      "different_reference_change_count": 0
+    },
+    {
+      "collection": "CM025",
+      "reference": 2,
+      "n": 50,
+      "disagreements_reference_local": 9,
+      "disagreements_archived": 9,
+      "different_query_agreement_status": 0,
+      "different_reference_change_count": 0
+    },
+    {
+      "collection": "JAVELIN",
+      "reference": 0,
+      "n": 146,
+      "disagreements_reference_local": 30,
+      "disagreements_archived": 30,
+      "different_query_agreement_status": 0,
+      "different_reference_change_count": 0
+    },
+    {
+      "collection": "JAVELIN",
+      "reference": 1,
+      "n": 146,
+      "disagreements_reference_local": 21,
+      "disagreements_archived": 21,
+      "different_query_agreement_status": 0,
+      "different_reference_change_count": 0
+    },
+    {
+      "collection": "JAVELIN",
+      "reference": 2,
+      "n": 146,
+      "disagreements_reference_local": 17,
+      "disagreements_archived": 17,
+      "different_query_agreement_status": 0,
+      "different_reference_change_count": 0
+    }
+  ]
+}

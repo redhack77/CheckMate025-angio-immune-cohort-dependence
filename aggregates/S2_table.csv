@@ -1,0 +1,4 @@
+cohort,reference_selection,reference_n,addition_n,any_reference_change_n,reference_changes_min,reference_changes_median,reference_changes_max,reference_C3_cross_min,reference_C3_cross_median,reference_C3_cross_max,new_dynamic_vs_full_n,new_dynamic_vs_frozen_medoid_n,mapping_tie_cases,medoid_distance_tie_cases
+JAVELIN,"first fixed 80% subset, seed 17",580,146,126,0,56.0,196,0,0.0,111,29,30,0,0
+Braun,"first fixed 80% subset, seed 17",248,63,57,0,29,82,0,13,40,8,8,0,0
+CM025,"first fixed 80% subset, seed 17",200,50,40,0,4.5,59,0,1.0,21,11,10,0,0

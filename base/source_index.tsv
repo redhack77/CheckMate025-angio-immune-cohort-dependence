@@ -1,0 +1,7 @@
+role	official_access	pinned_local_input_or_record	sha256_or_note	used_in
+Fixed Braun score matrix	https://doi.org/10.5281/zenodo.11942459	Enrichment-Angio-Immune-Clusters-Braun.txt	615d55b5c42caa2e010af3532b07b388d833ff040e00b92a13b483858f5f6398	Core input; 91 by 311; 250 nested
+Fixed JAVELIN score matrix	https://doi.org/10.5281/zenodo.11942459	Javelin-Renal-Enrichment-and-Cluster-Results.txt	d6a06c34f7f2304e8a7fd4b7a2501b78707a5419bbe516b9411eda65fb003d8f	Core input; 91 by 726
+Original authors' code	https://doi.org/10.5281/zenodo.7317331	Angio-Immune_Cluster_Identification.R	See original archive licence and notice	Attribution/reference; not executed
+Braun supplement	https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-020-0839-y/MediaObjects/41591_2020_839_MOESM2_ESM.xlsx	S1_Clinical_and_Immune_Data	a1f8683676d416b255291dcaa007aa0fa48c736c23e6a7a566664ba528bf205b	Clinical bridge source only; original workbook not in current S1 Code
+JAVELIN supplement	https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-020-1044-8/MediaObjects/41591_2020_1044_MOESM3_ESM.xlsx	S11; S13; S16	673c5fd66813e3267b3a514074ac22d090a258b1094b45119d592405d5f663ed	Denominator and linkage provenance only; no PFS inference
+Derived bridge source	See Braun supplement	clinical_bridge_input.csv	ee2df8816b424d28a5dfc71f75a9cc3fae4f17bf5818f0ab32a9061178a97a83	Core input rebuilt locally; not bundled for redistribution

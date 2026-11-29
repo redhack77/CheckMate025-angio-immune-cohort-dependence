@@ -1,0 +1,646 @@
+{
+  "analysis": "Post hoc 80% retention Monte Carlo sensitivity; computed 25 November 2026",
+  "scope": "The two 100-draw series reuse each collection's patients and baseline. CM025 is nested in Braun.",
+  "input_sha256": {
+    "JAVELIN_scores.csv": "4872a5da95b2e3732155956e2ec9edd9af78b57f5b9c9cdd7ea7916e99ea1305",
+    "Braun_scores.csv": "8f5bc96b6aa70ea4496574d6a554db36c4ca0e9d7a6a4036b333c7d45309937a",
+    "CM025_scores.csv": "fcefdfd7adcd33bf3ae1a79596b6dfb2e017f02a517526b53de277a26b5dcd8a",
+    "Q4_legacy_cases.json": "d92373d78607e477a63902716892efd57ba979cc545fd2fe83b71039747da2cc"
+  },
+  "generator": "PCG64, reset per collection and series",
+  "legacy_seed": 17,
+  "seeds_A_B": [
+    2026112501,
+    2026112502
+  ],
+  "draws_per_new_series": 100,
+  "collections": {
+    "JAVELIN": {
+      "subset_size": 580,
+      "original_halves_10_each": {
+        "n": 726,
+        "neither": 364,
+        "first_only": 27,
+        "second_only": 37,
+        "both": 298,
+        "binary_status_differs": 64,
+        "spearman_frequency": 0.902142008059642,
+        "frequency_median_A_B": [
+          0.0,
+          0.0
+        ],
+        "inclusion_range_A_B": [
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            10
+          ]
+        ]
+      },
+      "two_new_series_20_each": {
+        "n": 726,
+        "neither": 353,
+        "first_only": 43,
+        "second_only": 12,
+        "both": 318,
+        "binary_status_differs": 55,
+        "spearman_frequency": 0.9310112787223613,
+        "frequency_median_A_B": [
+          0.0,
+          0.0
+        ],
+        "inclusion_range_A_B": [
+          [
+            8,
+            20
+          ],
+          [
+            9,
+            20
+          ]
+        ]
+      },
+      "two_new_series_100_each": {
+        "all": {
+          "n": 726,
+          "neither": 251,
+          "first_only": 27,
+          "second_only": 32,
+          "both": 416,
+          "binary_status_differs": 59,
+          "spearman_frequency": 0.9627277286690388,
+          "frequency_median_A_B": [
+            0.04791965566714491,
+            0.038218111002921135
+          ],
+          "inclusion_range_A_B": [
+            [
+              66,
+              91
+            ],
+            [
+              67,
+              93
+            ]
+          ]
+        },
+        "C1": {
+          "n": 246,
+          "neither": 109,
+          "first_only": 12,
+          "second_only": 17,
+          "both": 108,
+          "binary_status_differs": 29,
+          "spearman_frequency": 0.8939754115925187,
+          "frequency_median_A_B": [
+            0.0,
+            0.01162947937795808
+          ],
+          "inclusion_range_A_B": [
+            [
+              70,
+              91
+            ],
+            [
+              67,
+              90
+            ]
+          ]
+        },
+        "C2": {
+          "n": 233,
+          "neither": 0,
+          "first_only": 0,
+          "second_only": 0,
+          "both": 233,
+          "binary_status_differs": 0,
+          "spearman_frequency": 0.9407356458736531,
+          "frequency_median_A_B": [
+            0.42168674698795183,
+            0.4430379746835443
+          ],
+          "inclusion_range_A_B": [
+            [
+              68,
+              90
+            ],
+            [
+              69,
+              93
+            ]
+          ]
+        },
+        "C3": {
+          "n": 247,
+          "neither": 142,
+          "first_only": 15,
+          "second_only": 15,
+          "both": 75,
+          "binary_status_differs": 30,
+          "spearman_frequency": 0.859461357791281,
+          "frequency_median_A_B": [
+            0.0,
+            0.0
+          ],
+          "inclusion_range_A_B": [
+            [
+              66,
+              89
+            ],
+            [
+              68,
+              88
+            ]
+          ]
+        }
+      },
+      "original_20_vs_new_pooled_200": {
+        "n": 726,
+        "neither": 242,
+        "first_only": 9,
+        "second_only": 122,
+        "both": 353,
+        "binary_status_differs": 131,
+        "spearman_frequency": 0.9159747345820671,
+        "frequency_median_A_B": [
+          0.0,
+          0.04217479674796748
+        ],
+        "inclusion_range_A_B": [
+          [
+            10,
+            20
+          ],
+          [
+            142,
+            178
+          ]
+        ]
+      },
+      "mapping_ties_original_A_B": [
+        0,
+        0,
+        0
+      ],
+      "three_input_signatures_by_ever_change_A_B": [
+        {
+          "ever": {
+            "n": 443,
+            "medians": {
+              "AngiogenesisSignature": 0.047558021,
+              "HALLMARK_ANGIOGENESIS": 0.004818769,
+              "GO_T_CELL_ACTIVATION": -0.01672927
+            }
+          },
+          "never": {
+            "n": 283,
+            "medians": {
+              "AngiogenesisSignature": 0.007346667,
+              "HALLMARK_ANGIOGENESIS": -0.03246726,
+              "GO_T_CELL_ACTIVATION": 0.131147835
+            }
+          }
+        },
+        {
+          "ever": {
+            "n": 448,
+            "medians": {
+              "AngiogenesisSignature": 0.0424657335,
+              "HALLMARK_ANGIOGENESIS": 0.0066370345,
+              "GO_T_CELL_ACTIVATION": -0.017685089
+            }
+          },
+          "never": {
+            "n": 278,
+            "medians": {
+              "AngiogenesisSignature": 0.0196456675,
+              "HALLMARK_ANGIOGENESIS": -0.0335318565,
+              "GO_T_CELL_ACTIVATION": 0.14423116400000002
+            }
+          }
+        }
+      ]
+    },
+    "Braun": {
+      "subset_size": 248,
+      "original_halves_10_each": {
+        "n": 311,
+        "neither": 139,
+        "first_only": 33,
+        "second_only": 17,
+        "both": 122,
+        "binary_status_differs": 50,
+        "spearman_frequency": 0.8177105776575143,
+        "frequency_median_A_B": [
+          0.0,
+          0.0
+        ],
+        "inclusion_range_A_B": [
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            10
+          ]
+        ]
+      },
+      "two_new_series_20_each": {
+        "n": 311,
+        "neither": 118,
+        "first_only": 32,
+        "second_only": 15,
+        "both": 146,
+        "binary_status_differs": 47,
+        "spearman_frequency": 0.8723054234754425,
+        "frequency_median_A_B": [
+          0.06666666666666667,
+          0.05555555555555555
+        ],
+        "inclusion_range_A_B": [
+          [
+            10,
+            20
+          ],
+          [
+            10,
+            20
+          ]
+        ]
+      },
+      "two_new_series_100_each": {
+        "all": {
+          "n": 311,
+          "neither": 101,
+          "first_only": 16,
+          "second_only": 10,
+          "both": 184,
+          "binary_status_differs": 26,
+          "spearman_frequency": 0.9632524141090985,
+          "frequency_median_A_B": [
+            0.04938271604938271,
+            0.060240963855421686
+          ],
+          "inclusion_range_A_B": [
+            [
+              70,
+              92
+            ],
+            [
+              69,
+              92
+            ]
+          ]
+        },
+        "C1": {
+          "n": 105,
+          "neither": 57,
+          "first_only": 11,
+          "second_only": 8,
+          "both": 29,
+          "binary_status_differs": 19,
+          "spearman_frequency": 0.7515021376331402,
+          "frequency_median_A_B": [
+            0.0,
+            0.0
+          ],
+          "inclusion_range_A_B": [
+            [
+              71,
+              90
+            ],
+            [
+              69,
+              92
+            ]
+          ]
+        },
+        "C2": {
+          "n": 117,
+          "neither": 0,
+          "first_only": 0,
+          "second_only": 0,
+          "both": 117,
+          "binary_status_differs": 0,
+          "spearman_frequency": 0.9704862509730471,
+          "frequency_median_A_B": [
+            0.41379310344827586,
+            0.39759036144578314
+          ],
+          "inclusion_range_A_B": [
+            [
+              72,
+              90
+            ],
+            [
+              69,
+              89
+            ]
+          ]
+        },
+        "C3": {
+          "n": 89,
+          "neither": 44,
+          "first_only": 5,
+          "second_only": 2,
+          "both": 38,
+          "binary_status_differs": 7,
+          "spearman_frequency": 0.9346870736463708,
+          "frequency_median_A_B": [
+            0.0,
+            0.0
+          ],
+          "inclusion_range_A_B": [
+            [
+              70,
+              92
+            ],
+            [
+              71,
+              90
+            ]
+          ]
+        }
+      },
+      "original_20_vs_new_pooled_200": {
+        "n": 311,
+        "neither": 97,
+        "first_only": 4,
+        "second_only": 42,
+        "both": 168,
+        "binary_status_differs": 46,
+        "spearman_frequency": 0.92305791878759,
+        "frequency_median_A_B": [
+          0.0625,
+          0.05454545454545454
+        ],
+        "inclusion_range_A_B": [
+          [
+            11,
+            20
+          ],
+          [
+            142,
+            175
+          ]
+        ]
+      },
+      "mapping_ties_original_A_B": [
+        0,
+        0,
+        0
+      ],
+      "three_input_signatures_by_ever_change_A_B": [
+        {
+          "ever": {
+            "n": 200,
+            "medians": {
+              "AngiogenesisSignature": -0.039503156,
+              "HALLMARK_ANGIOGENESIS": -0.023865567,
+              "GO_T_CELL_ACTIVATION": -0.033370818999999996
+            }
+          },
+          "never": {
+            "n": 111,
+            "medians": {
+              "AngiogenesisSignature": 0.035777091,
+              "HALLMARK_ANGIOGENESIS": -0.010858463,
+              "GO_T_CELL_ACTIVATION": -0.062460396
+            }
+          }
+        },
+        {
+          "ever": {
+            "n": 194,
+            "medians": {
+              "AngiogenesisSignature": -0.049661138,
+              "HALLMARK_ANGIOGENESIS": -0.0335252125,
+              "GO_T_CELL_ACTIVATION": -0.039151692
+            }
+          },
+          "never": {
+            "n": 117,
+            "medians": {
+              "AngiogenesisSignature": 0.045026636,
+              "HALLMARK_ANGIOGENESIS": 0.017837804,
+              "GO_T_CELL_ACTIVATION": -0.045176257
+            }
+          }
+        }
+      ]
+    },
+    "CM025": {
+      "subset_size": 200,
+      "original_halves_10_each": {
+        "n": 250,
+        "neither": 127,
+        "first_only": 10,
+        "second_only": 17,
+        "both": 96,
+        "binary_status_differs": 27,
+        "spearman_frequency": 0.8659971929170351,
+        "frequency_median_A_B": [
+          0.0,
+          0.0
+        ],
+        "inclusion_range_A_B": [
+          [
+            4,
+            10
+          ],
+          [
+            4,
+            10
+          ]
+        ]
+      },
+      "two_new_series_20_each": {
+        "n": 250,
+        "neither": 97,
+        "first_only": 14,
+        "second_only": 16,
+        "both": 123,
+        "binary_status_differs": 30,
+        "spearman_frequency": 0.8848525103720015,
+        "frequency_median_A_B": [
+          0.058823529411764705,
+          0.0625
+        ],
+        "inclusion_range_A_B": [
+          [
+            11,
+            20
+          ],
+          [
+            10,
+            20
+          ]
+        ]
+      },
+      "two_new_series_100_each": {
+        "all": {
+          "n": 250,
+          "neither": 75,
+          "first_only": 8,
+          "second_only": 6,
+          "both": 161,
+          "binary_status_differs": 14,
+          "spearman_frequency": 0.9760719460032308,
+          "frequency_median_A_B": [
+            0.07919092401851022,
+            0.08485160152806348
+          ],
+          "inclusion_range_A_B": [
+            [
+              69,
+              91
+            ],
+            [
+              67,
+              91
+            ]
+          ]
+        },
+        "C1": {
+          "n": 108,
+          "neither": 43,
+          "first_only": 2,
+          "second_only": 5,
+          "both": 58,
+          "binary_status_differs": 7,
+          "spearman_frequency": 0.9659397882806089,
+          "frequency_median_A_B": [
+            0.013076923076923076,
+            0.02454080096356519
+          ],
+          "inclusion_range_A_B": [
+            [
+              69,
+              91
+            ],
+            [
+              67,
+              90
+            ]
+          ]
+        },
+        "C2": {
+          "n": 46,
+          "neither": 0,
+          "first_only": 0,
+          "second_only": 0,
+          "both": 46,
+          "binary_status_differs": 0,
+          "spearman_frequency": 0.9137085621220085,
+          "frequency_median_A_B": [
+            0.20256410256410257,
+            0.22171409214092141
+          ],
+          "inclusion_range_A_B": [
+            [
+              73,
+              86
+            ],
+            [
+              72,
+              91
+            ]
+          ]
+        },
+        "C3": {
+          "n": 96,
+          "neither": 32,
+          "first_only": 6,
+          "second_only": 1,
+          "both": 57,
+          "binary_status_differs": 7,
+          "spearman_frequency": 0.9740743677415973,
+          "frequency_median_A_B": [
+            0.04908160192713038,
+            0.05063291139240506
+          ],
+          "inclusion_range_A_B": [
+            [
+              69,
+              89
+            ],
+            [
+              71,
+              91
+            ]
+          ]
+        }
+      },
+      "original_20_vs_new_pooled_200": {
+        "n": 250,
+        "neither": 75,
+        "first_only": 0,
+        "second_only": 52,
+        "both": 123,
+        "binary_status_differs": 52,
+        "spearman_frequency": 0.9158713867959198,
+        "frequency_median_A_B": [
+          0.0,
+          0.08684566351168631
+        ],
+        "inclusion_range_A_B": [
+          [
+            11,
+            20
+          ],
+          [
+            142,
+            176
+          ]
+        ]
+      },
+      "mapping_ties_original_A_B": [
+        0,
+        0,
+        0
+      ],
+      "three_input_signatures_by_ever_change_A_B": [
+        {
+          "ever": {
+            "n": 169,
+            "medians": {
+              "AngiogenesisSignature": 0.022553358,
+              "HALLMARK_ANGIOGENESIS": 0.024659895,
+              "GO_T_CELL_ACTIVATION": 0.012461969
+            }
+          },
+          "never": {
+            "n": 81,
+            "medians": {
+              "AngiogenesisSignature": 0.037737241,
+              "HALLMARK_ANGIOGENESIS": 0.017837804,
+              "GO_T_CELL_ACTIVATION": -0.059048632
+            }
+          }
+        },
+        {
+          "ever": {
+            "n": 167,
+            "medians": {
+              "AngiogenesisSignature": 0.007941103,
+              "HALLMARK_ANGIOGENESIS": -0.004964153,
+              "GO_T_CELL_ACTIVATION": 0.002603704
+            }
+          },
+          "never": {
+            "n": 83,
+            "medians": {
+              "AngiogenesisSignature": 0.076618344,
+              "HALLMARK_ANGIOGENESIS": 0.038383162,
+              "GO_T_CELL_ACTIVATION": 0.014836083
+            }
+          }
+        }
+      ]
+    }
+  }
+}

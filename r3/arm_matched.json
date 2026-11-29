@@ -1,0 +1,34 @@
+{
+  "seed": 20261125,
+  "draws": 100,
+  "nivolumab": 120,
+  "everolimus": 130,
+  "tied_mappings": 0,
+  "other_trial_participants": {
+    "min": 33,
+    "median": 40.0,
+    "max": 46,
+    "below": 0,
+    "equal": 0,
+    "above": 100,
+    "trial": 0
+  },
+  "overall_changes": {
+    "min": 10,
+    "median": 41.5,
+    "max": 102,
+    "below": 76,
+    "equal": 1,
+    "above": 23,
+    "trial": 56
+  },
+  "C3_crossings": {
+    "min": 1,
+    "median": 13.5,
+    "max": 46,
+    "below": 79,
+    "equal": 1,
+    "above": 20,
+    "trial": 25
+  }
+}

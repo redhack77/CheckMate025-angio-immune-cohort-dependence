@@ -1,0 +1,275 @@
+[
+  {
+    "path": "source/s1/reproducibility/analysis/PROTOCOL.md",
+    "origin": "S1_Code_source_only.zip!reproducibility/analysis/PROTOCOL.md",
+    "sha256": "fd2ae9fc007192162cf87c549f107ba5494709c30adcecdcdf016d809d3e07fb",
+    "bytes": 1902,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/analysis/regenerate_labels.R",
+    "origin": "S1_Code_source_only.zip!reproducibility/analysis/regenerate_labels.R",
+    "sha256": "48fa60c9c98834a963406c05f45352b2a5f33334bf2eb63f7e8fb3a3dffeaa9a",
+    "bytes": 1340,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/analysis/run.py",
+    "origin": "S1_Code_source_only.zip!reproducibility/analysis/run.py",
+    "sha256": "5b182dd36f226d0be0c685ba23378967829691484978e7991047f3185b2fa30d",
+    "bytes": 6410,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/analysis/verify_and_plot.R",
+    "origin": "S1_Code_source_only.zip!reproducibility/analysis/verify_and_plot.R",
+    "sha256": "027f7344d5cbe7ab82746ff71c0fe429bc5fa0f271096d25816a06e76f4a5568",
+    "bytes": 6644,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/export_supporting.py",
+    "origin": "S1_Code_source_only.zip!reproducibility/export_supporting.py",
+    "sha256": "bf3c357cb6a3030c7b4dcda259e2480e1b6ded3a92d67b28f00480ee3cbf6e75",
+    "bytes": 2945,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/renal-classifier-portability-v3/Enrichment-Angio-Immune-Clusters-Braun.txt",
+    "origin": "S1_Code_source_only.zip!reproducibility/renal-classifier-portability-v3/Enrichment-Angio-Immune-Clusters-Braun.txt",
+    "sha256": "615d55b5c42caa2e010af3532b07b388d833ff040e00b92a13b483858f5f6398",
+    "bytes": 376271,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/renal-classifier-portability-v3/Javelin-Renal-Enrichment-and-Cluster-Results.txt",
+    "origin": "S1_Code_source_only.zip!reproducibility/renal-classifier-portability-v3/Javelin-Renal-Enrichment-and-Cluster-Results.txt",
+    "sha256": "d6a06c34f7f2304e8a7fd4b7a2501b78707a5419bbe516b9411eda65fb003d8f",
+    "bytes": 849975,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/renal-classifier-portability-v3/PROTOCOL.md",
+    "origin": "S1_Code_source_only.zip!reproducibility/renal-classifier-portability-v3/PROTOCOL.md",
+    "sha256": "5d4dfadd020331ed3fc4a424861edda096eecd56b97fc37c3e33ff4a1204c512",
+    "bytes": 1771,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/renal-classifier-portability-v3/run.py",
+    "origin": "S1_Code_source_only.zip!reproducibility/renal-classifier-portability-v3/run.py",
+    "sha256": "cccd403872288c77a22bcac148a48ee48b43890e672dc7b43f1db684d2e1e4e8",
+    "bytes": 2925,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/renal-portability-followup-v4/PROTOCOL.md",
+    "origin": "S1_Code_source_only.zip!reproducibility/renal-portability-followup-v4/PROTOCOL.md",
+    "sha256": "88033023df5e051c878b5d0763259e2d147c01414c51cfe2d7d28fe8a0d5925d",
+    "bytes": 2849,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/renal-portability-followup-v4/bridge.R",
+    "origin": "S1_Code_source_only.zip!reproducibility/renal-portability-followup-v4/bridge.R",
+    "sha256": "0215b54aff9c6ebbb33ff621d3ba5936889618e5758e725a68cf9d370b1cbc4d",
+    "bytes": 430,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/renal-portability-followup-v4/clinical_bridge_input.csv",
+    "origin": "S1_Code_source_only.zip!reproducibility/renal-portability-followup-v4/clinical_bridge_input.csv",
+    "sha256": "ee2df8816b424d28a5dfc71f75a9cc3fae4f17bf5818f0ab32a9061178a97a83",
+    "bytes": 27880,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/renal-portability-followup-v4/run.py",
+    "origin": "S1_Code_source_only.zip!reproducibility/renal-portability-followup-v4/run.py",
+    "sha256": "b41925d40544df7f8440b3740a10550a047b23bad77c3d13727ccdd39f34db00",
+    "bytes": 6866,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/renal-portability-followup-v4/verify.R",
+    "origin": "S1_Code_source_only.zip!reproducibility/renal-portability-followup-v4/verify.R",
+    "sha256": "00656b969e3b27643c560c52f3fad9e73018d0c34b955957e5a8972cd2b87fb9",
+    "bytes": 861,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/run_all.py",
+    "origin": "S1_Code_source_only.zip!reproducibility/run_all.py",
+    "sha256": "4f08120974d8154631cc73cf1277f4fc73cb259f5ac9e4ff5cf3e4def67424b0",
+    "bytes": 4504,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/verify_supporting.R",
+    "origin": "S1_Code_source_only.zip!reproducibility/verify_supporting.R",
+    "sha256": "6e744880fcd9f4536781e539d9c694d0c81f09e4b0fc6f4291c7dd686af6dcc5",
+    "bytes": 3224,
+    "unchanged": true
+  },
+  {
+    "path": "source/s1/reproducibility/SOURCE_MANIFEST.json",
+    "origin": "release-scope manifest or documentation",
+    "sha256": "e7d473712a4b02d20605f4f418c3fa0bfdf6e16143d195117fc60a16bb609e63",
+    "bytes": 2004,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/run.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/run.py",
+    "sha256": "aff3f6f6538417ac1fc6e45decdb6665332d49cbde8e811d20ed090fb67181a6",
+    "bytes": 13203,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/test_q4.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/test_q4.py",
+    "sha256": "96dc2cd8edcf3ee27c48c00ceececb0f9f4b7aa68bbfa92cfcb278c489177947",
+    "bytes": 1534,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/test_q5.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/test_q5.py",
+    "sha256": "17ff3a8f42244e1f8492e12c066bc6e58271dac870ca349b8a95f462ebfc93f1",
+    "bytes": 1468,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/test_core.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/test_core.py",
+    "sha256": "e6041ac7dac4840323a00701a2485fa1ec3d0750b476b795145b803cf3941587",
+    "bytes": 630,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/test_report.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/test_report.py",
+    "sha256": "6a9aa9a6401d701e2c7d04f3f8049ac0d8ba7933cf0a6ce76a1062ddc2413afa",
+    "bytes": 853,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/core.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/core.py",
+    "sha256": "9ffc10d210f926801d960837fe197dda047a313df28c4e67c2a788682040e1fd",
+    "bytes": 1043,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/isolate.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/isolate.py",
+    "sha256": "6fcd55fabb3bb66f10e18d8074f2e97a2a027b6756a452db26df3f05c05404ee",
+    "bytes": 1889,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/run_pipeline.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/run_pipeline.py",
+    "sha256": "44d51b441947ba8170f8817712e09be4a34c1c80d44c29f74a662b47cc6f911c",
+    "bytes": 1376,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/test_r.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/test_r.py",
+    "sha256": "44c01f63d45aa2cde0b61b184705802f4eb6a8adb68e33ffcd92d12cea97644a",
+    "bytes": 516,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/test_isolation.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/test_isolation.py",
+    "sha256": "4116ff60cf05a8426f746d4340b01be58164eb47d9aa44381fd3450a496389eb",
+    "bytes": 465,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/test_q2.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/test_q2.py",
+    "sha256": "ff499a4db3381fa2b191a5598931e883b4b83af5cd533a348ceaaf6f63e0d614",
+    "bytes": 591,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/verify.R",
+    "origin": "S2_Code_v10_source_only.zip!analysis/verify.R",
+    "sha256": "d6c57ef1ee99580295b2a24684d95ffc302d5be6b7b48981552b53b21e87d38a",
+    "bytes": 4162,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/test_q3.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/test_q3.py",
+    "sha256": "1e07f4987d0fc775efb637bed25e3cf44615ba1be63e4b25f395b6044de51e92",
+    "bytes": 734,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/test_pipeline.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/test_pipeline.py",
+    "sha256": "011bb4824ec1a1ccc530f1982145444ec9a70b97a7242d88777203e1ec343207",
+    "bytes": 450,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/report.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/report.py",
+    "sha256": "6eb3dad23bacae4a7bbb7df3332237da1349ef0f438277999085292690034eec",
+    "bytes": 7931,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/test_export.py",
+    "origin": "S2_Code_v10_source_only.zip!analysis/test_export.py",
+    "sha256": "117166181a3d28d0751d310be96fc19acf194e082be9532ee1240e3b21245caa",
+    "bytes": 744,
+    "unchanged": true
+  },
+  {
+    "path": "source/extended/analysis/PROTOCOL.md",
+    "origin": "S2_Code_v10_source_only.zip!analysis/PROTOCOL.md",
+    "sha256": "e9c401537c77f09fbf3d59162afb6538bad544d996382bd8ef758f3e758d9089",
+    "bytes": 4779,
+    "unchanged": true
+  },
+  {
+    "path": "source/frequency/frequency.py",
+    "origin": "v12 editorial/frequency/frequency.py (retained in v14)",
+    "sha256": "09f9bfbac15b65ba4fd0f62de34fde2b6f230d79f105486dba24a2fccc3f1da2",
+    "bytes": 7231,
+    "unchanged": true
+  },
+  {
+    "path": "source/frequency/verify_plot.R",
+    "origin": "v12 editorial/frequency/verify_plot.R (retained in v14)",
+    "sha256": "868c1ba6e1a4d7c85f22b0c885d444d73d1b1098f96b6cd5127f6dfd97f517eb",
+    "bytes": 4234,
+    "unchanged": true
+  },
+  {
+    "path": "source/frequency/test_frequency.py",
+    "origin": "v12 editorial/frequency/test_frequency.py (retained in v14)",
+    "sha256": "9f51449cfae6906f9e82f756c958e9824d1850ec189b6a744f95196a04577ff8",
+    "bytes": 2580,
+    "unchanged": true
+  },
+  {
+    "path": "source/frequency/PROTOCOL_AND_REPRODUCIBILITY.md",
+    "origin": "v12 editorial/frequency/PROTOCOL_AND_REPRODUCIBILITY.md (retained in v14)",
+    "sha256": "0f937eef522ddd85d609b6dad68ab7f5df9fd4770623395d3e134e25d7d0ad45",
+    "bytes": 5963,
+    "unchanged": true
+  },
+  {
+    "path": "source/make_figures.R",
+    "origin": "v14 recovered original make_figures.R",
+    "sha256": "f124c03d899257915c823003136dbc69b00049596eca55ca4898923a03518bb3",
+    "bytes": 4394,
+    "unchanged": true
+  }
+]

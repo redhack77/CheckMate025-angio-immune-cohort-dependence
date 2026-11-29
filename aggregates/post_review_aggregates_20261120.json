@@ -1,0 +1,292 @@
+{
+  "revision_date": "2026-11-20",
+  "fixed_Braun_source_sha256": "615d55b5c42caa2e010af3532b07b388d833ff040e00b92a13b483858f5f6398",
+  "scope": "Aggregate diagnostics on saved fixed-score partitions; no reclustering or outcome modelling.",
+  "primary": {
+    "n": 250,
+    "paths": {
+      "dynamic": {
+        "old_by_new_counts": [
+          [
+            80,
+            3,
+            0
+          ],
+          [
+            28,
+            42,
+            24
+          ],
+          [
+            0,
+            1,
+            72
+          ]
+        ],
+        "best_membership_overlap": 194,
+        "runner_up_membership_overlap": 105,
+        "adjusted_rand_vs_original": 0.4844520172
+      },
+      "fixed": {
+        "old_by_new_counts": [
+          [
+            78,
+            5,
+            0
+          ],
+          [
+            1,
+            65,
+            28
+          ],
+          [
+            0,
+            0,
+            73
+          ]
+        ],
+        "best_membership_overlap": 216,
+        "runner_up_membership_overlap": 106,
+        "adjusted_rand_vs_original": 0.6582496962
+      }
+    },
+    "three_class_paired": {
+      "neither": 171,
+      "dynamic_only": 45,
+      "fixed_only": 23,
+      "both": 11,
+      "dynamic_vs_fixed_different": 68
+    },
+    "c3_paired": {
+      "neither": 204,
+      "dynamic_only": 18,
+      "fixed_only": 21,
+      "both": 7,
+      "dynamic_vs_fixed_different": 39
+    },
+    "mean_profile_correlations_original_rows_restricted_columns": [
+      [
+        0.9761211745,
+        0.0947017581,
+        -0.987796807
+      ],
+      [
+        0.0181362214,
+        -0.5530486893,
+        0.1150618691
+      ],
+      [
+        -0.9910094874,
+        0.0421618689,
+        0.9829480876
+      ]
+    ],
+    "profile_correspondence_ranked": [
+      {
+        "restricted_labels_in_order_of_original_C1_C2_C3": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "sum_of_correlations": 1.4060205728
+      },
+      {
+        "restricted_labels_in_order_of_original_C1_C2_C3": [
+          "C1",
+          "C3",
+          "C2"
+        ],
+        "sum_of_correlations": 1.1333449125
+      },
+      {
+        "restricted_labels_in_order_of_original_C1_C2_C3": [
+          "C2",
+          "C1",
+          "C3"
+        ],
+        "sum_of_correlations": 1.0957860671
+      },
+      {
+        "restricted_labels_in_order_of_original_C1_C2_C3": [
+          "C2",
+          "C3",
+          "C1"
+        ],
+        "sum_of_correlations": -0.7812458602
+      },
+      {
+        "restricted_labels_in_order_of_original_C1_C2_C3": [
+          "C3",
+          "C1",
+          "C2"
+        ],
+        "sum_of_correlations": -0.9274987166
+      },
+      {
+        "restricted_labels_in_order_of_original_C1_C2_C3": [
+          "C3",
+          "C2",
+          "C1"
+        ],
+        "sum_of_correlations": -2.5318549837
+      }
+    ],
+    "disjoint_c3_groups": {
+      "retained_n": 72,
+      "entered_n": 24,
+      "mean_profile_correlation": 0.4369192044
+    }
+  },
+  "random250_composition": {
+    "actual": {
+      "CM025": 250,
+      "other_trials": 0,
+      "nivolumab": 120,
+      "everolimus": 130
+    },
+    "random_draws": 100,
+    "random": {
+      "CM025": {
+        "min": 195,
+        "median": 201.0,
+        "max": 209
+      },
+      "other_trials": {
+        "min": 41,
+        "median": 49.0,
+        "max": 55
+      },
+      "nivolumab": {
+        "min": 136,
+        "median": 146.0,
+        "max": 155
+      },
+      "everolimus": {
+        "min": 95,
+        "median": 104.0,
+        "max": 114
+      }
+    }
+  },
+  "first_ten_vs_last_ten": {
+    "JAVELIN": {
+      "observed_in_both_halves_n": 726,
+      "positive_first_only": 27,
+      "positive_second_only": 37,
+      "different_ever_observed_status": 64
+    },
+    "Braun": {
+      "observed_in_both_halves_n": 311,
+      "positive_first_only": 33,
+      "positive_second_only": 17,
+      "different_ever_observed_status": 50
+    },
+    "CM025": {
+      "observed_in_both_halves_n": 250,
+      "positive_first_only": 10,
+      "positive_second_only": 17,
+      "different_ever_observed_status": 27
+    }
+  },
+  "frozen_rule": {
+    "references": [
+      {
+        "collection": "JAVELIN",
+        "reference_index": 0,
+        "reference_n": 580,
+        "tree_vs_nearest_medoid_different": 82,
+        "tree_vs_nearest_medoid_c3_different": 39,
+        "nearest_medoid_near_ties_n": 0,
+        "query_n": 146,
+        "query_dynamic_vs_frozen_different": 30
+      },
+      {
+        "collection": "JAVELIN",
+        "reference_index": 1,
+        "reference_n": 580,
+        "tree_vs_nearest_medoid_different": 61,
+        "tree_vs_nearest_medoid_c3_different": 18,
+        "nearest_medoid_near_ties_n": 0,
+        "query_n": 146,
+        "query_dynamic_vs_frozen_different": 21
+      },
+      {
+        "collection": "JAVELIN",
+        "reference_index": 2,
+        "reference_n": 580,
+        "tree_vs_nearest_medoid_different": 82,
+        "tree_vs_nearest_medoid_c3_different": 52,
+        "nearest_medoid_near_ties_n": 0,
+        "query_n": 146,
+        "query_dynamic_vs_frozen_different": 17
+      },
+      {
+        "collection": "Braun",
+        "reference_index": 0,
+        "reference_n": 248,
+        "tree_vs_nearest_medoid_different": 22,
+        "tree_vs_nearest_medoid_c3_different": 9,
+        "nearest_medoid_near_ties_n": 0,
+        "query_n": 63,
+        "query_dynamic_vs_frozen_different": 8
+      },
+      {
+        "collection": "Braun",
+        "reference_index": 1,
+        "reference_n": 248,
+        "tree_vs_nearest_medoid_different": 23,
+        "tree_vs_nearest_medoid_c3_different": 11,
+        "nearest_medoid_near_ties_n": 0,
+        "query_n": 63,
+        "query_dynamic_vs_frozen_different": 8
+      },
+      {
+        "collection": "Braun",
+        "reference_index": 2,
+        "reference_n": 248,
+        "tree_vs_nearest_medoid_different": 41,
+        "tree_vs_nearest_medoid_c3_different": 23,
+        "nearest_medoid_near_ties_n": 0,
+        "query_n": 63,
+        "query_dynamic_vs_frozen_different": 11
+      },
+      {
+        "collection": "CM025",
+        "reference_index": 0,
+        "reference_n": 200,
+        "tree_vs_nearest_medoid_different": 24,
+        "tree_vs_nearest_medoid_c3_different": 7,
+        "nearest_medoid_near_ties_n": 0,
+        "query_n": 50,
+        "query_dynamic_vs_frozen_different": 10
+      },
+      {
+        "collection": "CM025",
+        "reference_index": 1,
+        "reference_n": 200,
+        "tree_vs_nearest_medoid_different": 18,
+        "tree_vs_nearest_medoid_c3_different": 9,
+        "nearest_medoid_near_ties_n": 0,
+        "query_n": 50,
+        "query_dynamic_vs_frozen_different": 6
+      },
+      {
+        "collection": "CM025",
+        "reference_index": 2,
+        "reference_n": 200,
+        "tree_vs_nearest_medoid_different": 23,
+        "tree_vs_nearest_medoid_c3_different": 15,
+        "nearest_medoid_near_ties_n": 0,
+        "query_n": 50,
+        "query_dynamic_vs_frozen_different": 9
+      }
+    ],
+    "unique_query_ids_within_collection": {
+      "JAVELIN": 353,
+      "Braun": 159,
+      "CM025": 122
+    },
+    "shared_query_ids_Braun_CM025": 64,
+    "saved_query_assignments_verified": 777
+  }
+}

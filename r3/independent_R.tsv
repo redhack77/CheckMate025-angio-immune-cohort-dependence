@@ -1,0 +1,14 @@
+measure	value
+checkmate025_n	250
+n_proper_internal_clades_in_one_tree	248
+n_exact_common_proper_clades	148
+largest_exact_common_proper_clade_size	13
+dynamic_C2_fixed_C3	22
+dynamic_C3_fixed_C2	17
+n_common_blocks_dynamic_C2_fixed_C3	5
+n_common_blocks_dynamic_C3_fixed_C2	9
+largest_common_block_across_C3	12
+c3_disagreement_all	39
+all_disagreements	68
+dynamic_vs_archive	56
+fixed_vs_archive	34

@@ -1,0 +1,561 @@
+{
+  "analysis_1_treatment_arm_balance": {
+    "overall_cm025": {
+      "n": 250,
+      "nivolumab": 120,
+      "everolimus": 130,
+      "nivolumab_pct": 48.0
+    },
+    "original_braun_labels_in_cm025": {
+      "C1": {
+        "n": 83,
+        "nivolumab": 41,
+        "everolimus": 42,
+        "nivolumab_pct": 49.4
+      },
+      "C2": {
+        "n": 94,
+        "nivolumab": 42,
+        "everolimus": 52,
+        "nivolumab_pct": 44.7
+      },
+      "C3": {
+        "n": 73,
+        "nivolumab": 37,
+        "everolimus": 36,
+        "nivolumab_pct": 50.7
+      }
+    },
+    "dynamic_changed_vs_unchanged": {
+      "changed_56": {
+        "n": 56,
+        "nivolumab": 23,
+        "everolimus": 33,
+        "nivolumab_pct": 41.1
+      },
+      "unchanged_194": {
+        "n": 194,
+        "nivolumab": 97,
+        "everolimus": 97,
+        "nivolumab_pct": 50.0
+      },
+      "fisher_exact_p": 0.2882
+    },
+    "c3_transition_groups": {
+      "retained_72": {
+        "n": 72,
+        "nivolumab": 37,
+        "everolimus": 35,
+        "nivolumab_pct": 51.4
+      },
+      "entered_24": {
+        "n": 24,
+        "nivolumab": 10,
+        "everolimus": 14,
+        "nivolumab_pct": 41.7
+      },
+      "exited_1": {
+        "n": 1,
+        "nivolumab": 0,
+        "everolimus": 1,
+        "nivolumab_pct": 0.0
+      },
+      "non_c3_153": {
+        "n": 153,
+        "nivolumab": 73,
+        "everolimus": 80,
+        "nivolumab_pct": 47.7
+      },
+      "fisher_exact_p_entered_vs_retained": 0.483
+    },
+    "dynamic_vs_fixed_discordant": {
+      "differ_68": {
+        "n": 68,
+        "nivolumab": 30,
+        "everolimus": 38,
+        "nivolumab_pct": 44.1
+      },
+      "agree_182": {
+        "n": 182,
+        "nivolumab": 90,
+        "everolimus": 92,
+        "nivolumab_pct": 49.5
+      },
+      "fisher_exact_p": 0.4795
+    },
+    "transition_cells_3x3": {
+      "C1->C1": {
+        "n": 80,
+        "nivolumab": 39,
+        "everolimus": 41,
+        "nivolumab_pct": 48.8
+      },
+      "C1->C2": {
+        "n": 3,
+        "nivolumab": 2,
+        "everolimus": 1,
+        "nivolumab_pct": 66.7
+      },
+      "C1->C3": {
+        "n": 0,
+        "nivolumab": 0,
+        "everolimus": 0,
+        "nivolumab_pct": null
+      },
+      "C2->C1": {
+        "n": 28,
+        "nivolumab": 11,
+        "everolimus": 17,
+        "nivolumab_pct": 39.3
+      },
+      "C2->C2": {
+        "n": 42,
+        "nivolumab": 21,
+        "everolimus": 21,
+        "nivolumab_pct": 50.0
+      },
+      "C2->C3": {
+        "n": 24,
+        "nivolumab": 10,
+        "everolimus": 14,
+        "nivolumab_pct": 41.7
+      },
+      "C3->C1": {
+        "n": 0,
+        "nivolumab": 0,
+        "everolimus": 0,
+        "nivolumab_pct": null
+      },
+      "C3->C2": {
+        "n": 1,
+        "nivolumab": 0,
+        "everolimus": 1,
+        "nivolumab_pct": 0.0
+      },
+      "C3->C3": {
+        "n": 72,
+        "nivolumab": 37,
+        "everolimus": 35,
+        "nivolumab_pct": 51.4
+      }
+    }
+  },
+  "analysis_2_silhouette_and_pc1_geometry": {
+    "braun_311_silhouette_corr_profile_euclidean": {
+      "overall": {
+        "n": 311,
+        "mean": 0.2787,
+        "median": 0.2843,
+        "q1": 0.1205,
+        "q3": 0.4651,
+        "min": -0.2604,
+        "max": 0.572,
+        "pct_negative": 9.65,
+        "n_negative": 30
+      },
+      "C1": {
+        "n": 105,
+        "mean": 0.3871,
+        "median": 0.4206,
+        "q1": 0.3092,
+        "q3": 0.5036,
+        "min": 0.0433,
+        "max": 0.5405,
+        "pct_negative": 0.0,
+        "n_negative": 0
+      },
+      "C2": {
+        "n": 117,
+        "mean": 0.085,
+        "median": 0.112,
+        "q1": 0.0094,
+        "q3": 0.1901,
+        "min": -0.2604,
+        "max": 0.2933,
+        "pct_negative": 24.79,
+        "n_negative": 29
+      },
+      "C3": {
+        "n": 89,
+        "mean": 0.4055,
+        "median": 0.4457,
+        "q1": 0.3271,
+        "q3": 0.5425,
+        "min": -0.0969,
+        "max": 0.572,
+        "pct_negative": 1.12,
+        "n_negative": 1
+      }
+    },
+    "braun_311_silhouette_direct_91score_euclidean": {
+      "overall": {
+        "n": 311,
+        "mean": 0.0887,
+        "median": 0.0882,
+        "q1": -0.0194,
+        "q3": 0.2065,
+        "min": -0.2178,
+        "max": 0.3467,
+        "pct_negative": 30.23,
+        "n_negative": 94
+      },
+      "C1": {
+        "n": 105,
+        "mean": 0.1532,
+        "median": 0.1731,
+        "q1": 0.0943,
+        "q3": 0.2175,
+        "min": -0.1106,
+        "max": 0.2832,
+        "pct_negative": 6.67,
+        "n_negative": 7
+      },
+      "C2": {
+        "n": 117,
+        "mean": -0.0348,
+        "median": -0.0294,
+        "q1": -0.0768,
+        "q3": 0.0206,
+        "min": -0.2178,
+        "max": 0.1007,
+        "pct_negative": 64.1,
+        "n_negative": 75
+      },
+      "C3": {
+        "n": 89,
+        "mean": 0.1748,
+        "median": 0.2112,
+        "q1": 0.1283,
+        "q3": 0.2693,
+        "min": -0.1855,
+        "max": 0.3467,
+        "pct_negative": 13.48,
+        "n_negative": 12
+      }
+    },
+    "braun_311_silhouette_1_minus_r": {
+      "overall": {
+        "n": 311,
+        "mean": 0.1911,
+        "median": 0.2643,
+        "q1": -0.0674,
+        "q3": 0.4023,
+        "min": -0.2633,
+        "max": 0.5776,
+        "pct_negative": 34.73,
+        "n_negative": 108
+      },
+      "C1": {
+        "n": 105,
+        "mean": 0.3467,
+        "median": 0.3374,
+        "q1": 0.2704,
+        "q3": 0.442,
+        "min": 0.1495,
+        "max": 0.5143,
+        "pct_negative": 0.0,
+        "n_negative": 0
+      },
+      "C2": {
+        "n": 117,
+        "mean": -0.1012,
+        "median": -0.0957,
+        "q1": -0.1478,
+        "q3": -0.0552,
+        "min": -0.2633,
+        "max": 0.0598,
+        "pct_negative": 92.31,
+        "n_negative": 108
+      },
+      "C3": {
+        "n": 89,
+        "mean": 0.3917,
+        "median": 0.3906,
+        "q1": 0.311,
+        "q3": 0.5024,
+        "min": 0.1149,
+        "max": 0.5776,
+        "pct_negative": 0.0,
+        "n_negative": 0
+      }
+    },
+    "braun_311_pc1_geometry": {
+      "pc1_var_explained_pct": 45.87,
+      "pc2_var_explained_pct": 13.53,
+      "C1": {
+        "n": 105,
+        "mean": -1.6413,
+        "median": -1.5845,
+        "q1": -2.5559,
+        "q3": -0.7861,
+        "min": -3.9624,
+        "max": 1.8535,
+        "pct_negative": 88.57,
+        "n_negative": 93
+      },
+      "C2": {
+        "n": 117,
+        "mean": -0.0682,
+        "median": -0.0311,
+        "q1": -1.3287,
+        "q3": 1.1373,
+        "min": -3.2071,
+        "max": 4.0074,
+        "pct_negative": 50.43,
+        "n_negative": 59
+      },
+      "C3": {
+        "n": 89,
+        "mean": 2.026,
+        "median": 2.1295,
+        "q1": 1.3862,
+        "q3": 2.983,
+        "min": -1.7455,
+        "max": 4.8042,
+        "pct_negative": 8.99,
+        "n_negative": 8
+      },
+      "cm025_orig_c2_by_dynamic_destination": {
+        "to_C1_28": {
+          "n": 28,
+          "mean": -0.4113,
+          "median": -0.6098,
+          "q1": -1.4458,
+          "q3": 0.753,
+          "min": -2.9221,
+          "max": 2.8695,
+          "pct_negative": 64.29,
+          "n_negative": 18
+        },
+        "retained_C2_42": {
+          "n": 42,
+          "mean": 0.1246,
+          "median": 0.2317,
+          "q1": -1.1416,
+          "q3": 1.4021,
+          "min": -2.5792,
+          "max": 2.6803,
+          "pct_negative": 45.24,
+          "n_negative": 19
+        },
+        "to_C3_24": {
+          "n": 24,
+          "mean": 0.823,
+          "median": 0.8618,
+          "q1": 0.0818,
+          "q3": 1.9206,
+          "min": -2.5391,
+          "max": 4.0074,
+          "pct_negative": 20.83,
+          "n_negative": 5
+        }
+      }
+    },
+    "javelin_726_silhouette_corr_profile_euclidean": {
+      "overall": {
+        "n": 726,
+        "mean": 0.3126,
+        "median": 0.3705,
+        "q1": 0.1767,
+        "q3": 0.5147,
+        "min": -0.3552,
+        "max": 0.5913,
+        "pct_negative": 11.98,
+        "n_negative": 87
+      },
+      "C1": {
+        "n": 246,
+        "mean": 0.4234,
+        "median": 0.4598,
+        "q1": 0.3433,
+        "q3": 0.5324,
+        "min": 0.0061,
+        "max": 0.5739,
+        "pct_negative": 0.0,
+        "n_negative": 0
+      },
+      "C2": {
+        "n": 233,
+        "mean": 0.0709,
+        "median": 0.1013,
+        "q1": -0.0482,
+        "q3": 0.208,
+        "min": -0.3552,
+        "max": 0.3024,
+        "pct_negative": 32.62,
+        "n_negative": 76
+      },
+      "C3": {
+        "n": 247,
+        "mean": 0.4302,
+        "median": 0.4866,
+        "q1": 0.3757,
+        "q3": 0.5566,
+        "min": -0.2729,
+        "max": 0.5913,
+        "pct_negative": 4.45,
+        "n_negative": 11
+      }
+    },
+    "javelin_726_silhouette_direct_91score_euclidean": {
+      "overall": {
+        "n": 726,
+        "mean": 0.1421,
+        "median": 0.1597,
+        "q1": 0.0177,
+        "q3": 0.2806,
+        "min": -0.2735,
+        "max": 0.4165,
+        "pct_negative": 22.45,
+        "n_negative": 163
+      },
+      "C1": {
+        "n": 246,
+        "mean": 0.1887,
+        "median": 0.2241,
+        "q1": 0.1354,
+        "q3": 0.2718,
+        "min": -0.2645,
+        "max": 0.3669,
+        "pct_negative": 12.6,
+        "n_negative": 31
+      },
+      "C2": {
+        "n": 233,
+        "mean": -0.0158,
+        "median": -0.004,
+        "q1": -0.0956,
+        "q3": 0.0692,
+        "min": -0.2735,
+        "max": 0.1414,
+        "pct_negative": 51.07,
+        "n_negative": 119
+      },
+      "C3": {
+        "n": 247,
+        "mean": 0.2446,
+        "median": 0.285,
+        "q1": 0.1776,
+        "q3": 0.3431,
+        "min": -0.2139,
+        "max": 0.4165,
+        "pct_negative": 5.26,
+        "n_negative": 13
+      }
+    }
+  },
+  "analysis_3_alternative_distance_linkage_311_to_250": [
+    {
+      "variant": "Published: Euclidean(cor_profile) + complete",
+      "full_311_sizes_C1_C2_C3": [
+        105,
+        117,
+        89
+      ],
+      "full_311_agreement_with_published": "311/311 (100.0%)",
+      "cm025_311_to_250_changed": 56,
+      "cm025_311_to_250_changed_pct": 22.4,
+      "cm025_311_to_250_ARI": 0.4845,
+      "cm025_311_to_250_C3_jaccard": 0.7423,
+      "cm025_250_vs_published_changed": 56
+    },
+    {
+      "variant": "Euclidean(cor_profile) + average",
+      "full_311_sizes_C1_C2_C3": [
+        145,
+        92,
+        74
+      ],
+      "full_311_agreement_with_published": "256/311 (82.3%)",
+      "cm025_311_to_250_changed": 59,
+      "cm025_311_to_250_changed_pct": 23.6,
+      "cm025_311_to_250_ARI": 0.5421,
+      "cm025_311_to_250_C3_jaccard": 0.6316,
+      "cm025_250_vs_published_changed": 59
+    },
+    {
+      "variant": "Euclidean(cor_profile) + ward",
+      "full_311_sizes_C1_C2_C3": [
+        138,
+        64,
+        109
+      ],
+      "full_311_agreement_with_published": "252/311 (81.0%)",
+      "cm025_311_to_250_changed": 58,
+      "cm025_311_to_250_changed_pct": 23.2,
+      "cm025_311_to_250_ARI": 0.5565,
+      "cm025_311_to_250_C3_jaccard": 0.9175,
+      "cm025_250_vs_published_changed": 49
+    },
+    {
+      "variant": "Direct (1 - r) + complete",
+      "full_311_sizes_C1_C2_C3": [
+        68,
+        100,
+        143
+      ],
+      "full_311_agreement_with_published": "188/311 (60.5%)",
+      "cm025_311_to_250_changed": 85,
+      "cm025_311_to_250_changed_pct": 34.0,
+      "cm025_311_to_250_ARI": 0.3982,
+      "cm025_311_to_250_C3_jaccard": 0.7361,
+      "cm025_250_vs_published_changed": 98
+    },
+    {
+      "variant": "Direct (1 - r) + average",
+      "full_311_sizes_C1_C2_C3": [
+        141,
+        56,
+        114
+      ],
+      "full_311_agreement_with_published": "220/311 (70.7%)",
+      "cm025_311_to_250_changed": 78,
+      "cm025_311_to_250_changed_pct": 31.2,
+      "cm025_311_to_250_ARI": 0.4424,
+      "cm025_311_to_250_C3_jaccard": 0.6154,
+      "cm025_250_vs_published_changed": 77
+    },
+    {
+      "variant": "Direct 91-score Euclidean + complete",
+      "full_311_sizes_C1_C2_C3": [
+        93,
+        73,
+        145
+      ],
+      "full_311_agreement_with_published": "187/311 (60.1%)",
+      "cm025_311_to_250_changed": 102,
+      "cm025_311_to_250_changed_pct": 40.8,
+      "cm025_311_to_250_ARI": 0.2745,
+      "cm025_311_to_250_C3_jaccard": 0.4922,
+      "cm025_250_vs_published_changed": 96
+    },
+    {
+      "variant": "Direct 91-score Euclidean + average",
+      "full_311_sizes_C1_C2_C3": [
+        111,
+        93,
+        107
+      ],
+      "full_311_agreement_with_published": "169/311 (54.3%)",
+      "cm025_311_to_250_changed": 80,
+      "cm025_311_to_250_changed_pct": 32.0,
+      "cm025_311_to_250_ARI": 0.4802,
+      "cm025_311_to_250_C3_jaccard": 0.8108,
+      "cm025_250_vs_published_changed": 108
+    },
+    {
+      "variant": "Direct 91-score Euclidean + ward",
+      "full_311_sizes_C1_C2_C3": [
+        114,
+        104,
+        93
+      ],
+      "full_311_agreement_with_published": "183/311 (58.8%)",
+      "cm025_311_to_250_changed": 61,
+      "cm025_311_to_250_changed_pct": 24.4,
+      "cm025_311_to_250_ARI": 0.4464,
+      "cm025_311_to_250_C3_jaccard": 0.7426,
+      "cm025_250_vs_published_changed": 116
+    }
+  ]
+}
