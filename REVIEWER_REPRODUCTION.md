@@ -1,8 +1,8 @@
 # Reviewer's guide to reproducing the fixed-score renal cancer analysis
 
-**Manuscript:** Angio-immune subtype assignments in CheckMate025 are sensitive to the cohort used for clustering: a reanalysis of archived enrichment scores
+**Manuscript:** Angio-immune subtype assignments in CheckMate025 depend on the cohort used for clustering: a reanalysis of archived enrichment scores
 
-**Access status, 30 November 2026 (synced with Manuscript v16, end-to-end local verification on macOS arm64, and mechanistic/sensitivity checks).** All Python and base R reproduction scripts and non-identifying aggregate outputs are organized directly in this repository under `base/`, `r3/`, `sensitivity_20261126/`, `sensitivity_20261130/`, and `aggregates/` (matching main Tables 1–6, Figs 1–3, and S2 Text Tables A–I of Manuscript v16).
+**Access status, 30 November 2026 (synced with Manuscript v17, end-to-end local verification on macOS arm64, and mechanistic/sensitivity checks).** All Python and base R reproduction scripts and non-identifying aggregate outputs are organized directly in this repository under `base/`, `r3/`, `sensitivity_20261126/`, `sensitivity_20261130/`, and `aggregates/` (matching main Tables 1–6, Figs 1–3, and S2 Text Tables A–I of Manuscript v17).
 
 ## 1. Obtain and verify the analysis code
 

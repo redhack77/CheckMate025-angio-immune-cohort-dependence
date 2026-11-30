@@ -2,7 +2,7 @@
 
 Reproducible Python and base R code and non-identifying aggregate verification outputs accompanying:
 
-> **Angio-immune subtype assignments in CheckMate025 are sensitive to the cohort used for clustering: a reanalysis of archived enrichment scores** (*PLOS ONE* submission, Manuscript v16)
+> **Angio-immune subtype assignments in CheckMate025 depend on the cohort used for clustering: a reanalysis of archived enrichment scores** (*PLOS ONE* submission, Manuscript v17)
 
 ## Repository Contents
 
