@@ -1,8 +1,8 @@
 # Reviewer's guide to reproducing the fixed-score renal cancer analysis
 
-**Manuscript:** Angio-immune subtype assignments in CheckMate025 depend on the cohort used for clustering: a reanalysis of archived enrichment scores
+**Manuscript:** Angio-immune subtype assignments in CheckMate025 are sensitive to the cohort used for clustering: a reanalysis of archived enrichment scores
 
-**Access status, 29 November 2026 (synced with Manuscript v14, end-to-end local verification on macOS arm64, and three post hoc sensitivity checks).** All Python and base R reproduction scripts and non-identifying aggregate outputs are organized directly in this repository under `base/`, `r3/`, `sensitivity_20261126/`, and `aggregates/` (matching main Tables 1–6 and Figs 1–3 of Manuscript v14).
+**Access status, 30 November 2026 (synced with Manuscript v16, end-to-end local verification on macOS arm64, and mechanistic/sensitivity checks).** All Python and base R reproduction scripts and non-identifying aggregate outputs are organized directly in this repository under `base/`, `r3/`, `sensitivity_20261126/`, `sensitivity_20261130/`, and `aggregates/` (matching main Tables 1–6, Figs 1–3, and S2 Text Tables A–I of Manuscript v16).
 
 ## 1. Obtain and verify the analysis code
 
@@ -15,7 +15,7 @@ export TMPDIR="$PWD/private/scratch"
 export PYTHONDONTWRITEBYTECODE=1
 ```
 
-In the commands below, `base/` corresponds to the primary pipeline root (`run_all.py`), `r3/` contains the post hoc tree/resampling/C2-destination scripts, and `sensitivity_20261126/` contains the treatment-arm balance, silhouette/PC1, and seven alternative clustering scripts. On systems providing GNU coreutils, use `sha256sum -c SHA256_MANIFEST.tsv`.
+In the commands below, `base/` corresponds to the primary pipeline root (`run_all.py`), `r3/` contains the tree/resampling/C2-destination scripts, `sensitivity_20261126/` contains the treatment-arm balance, silhouette/PC1, and seven alternative clustering scripts, and `sensitivity_20261130/` contains the v16 uncertainty-interval, `k = 2–6` silhouette, and descriptive CheckMate025 survival sensitivity scripts (`mentor_review_analyses_20261130.py` and `mentor_review_check_20261130.R`, producing `aggregates/mentor_review_aggregate_20261130.json`). On systems providing GNU coreutils, use `sha256sum -c SHA256_MANIFEST.tsv`.
 
 ## 2. Download three inputs directly from their original sources
 

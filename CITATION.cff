@@ -1,11 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this reproduction code or aggregate verification outputs, please cite the accompanying manuscript."
-title: "Angio-immune subtype assignments in CheckMate025 depend on the cohort used for clustering: a reanalysis of archived enrichment scores"
+title: "Angio-immune subtype assignments in CheckMate025 are sensitive to the cohort used for clustering: a reanalysis of archived enrichment scores"
 type: software
+version: "1.0.1"
 authors:
   - family-names: "Zeng"
     given-names: "Sihua"
-    email: "joshua_zen@163.com"
+    email: "joshua_zen@outlook.com"
     affiliation: "Department of Oncology, Liuzhou Workers' Hospital, Liuzhou, Guangxi, China"
   - family-names: "Zhou"
     given-names: "Yanhua"
@@ -27,5 +28,5 @@ authors:
     affiliation: "Department of Oncology, Liuzhou Workers' Hospital, Liuzhou, Guangxi, China"
 license: MIT
 repository-code: "https://github.com/redhack77/CheckMate025-angio-immune-cohort-dependence"
-doi: "10.5281/zenodo.24653450"
-date-released: "2026-11-29"
+doi: "10.5281/zenodo.24653449"
+date-released: "2026-11-30"

@@ -2,17 +2,18 @@
 
 Reproducible Python and base R code and non-identifying aggregate verification outputs accompanying:
 
-> **Angio-immune subtype assignments in CheckMate025 depend on the cohort used for clustering: a reanalysis of archived enrichment scores** (*PLOS ONE* submission)
+> **Angio-immune subtype assignments in CheckMate025 are sensitive to the cohort used for clustering: a reanalysis of archived enrichment scores** (*PLOS ONE* submission, Manuscript v16)
 
 ## Repository Contents
 
 | Path | Description |
 | :--- | :--- |
 | `REVIEWER_REPRODUCTION.md` | Step-by-step reproduction commands, pinned package versions, and expected SHA-256 verification summary |
-| `base/` | Primary pipeline (`run_all.py`), clinical ID bridge verification (`verify_clinical_bridge.py`), 1,102 prespecified perturbation cases, independent base R checks, and figure companion scripts |
-| `r3/` | Post hoc patient-paired tree comparison, tree-branch audit, arm-matched random draws, 100-draw resampling series, C2 destination summaries, and independent R verification scripts |
+| `base/` | Primary pipeline (`run_all.py`), clinical ID bridge verification (`verify_clinical_bridge.py`), primary and perturbation analyses, independent base R checks, and figure companion scripts |
+| `r3/` | Patient-paired tree comparison, tree-branch audit, arm-matched random draws, 100-draw resampling series, C2 destination summaries, and independent R verification scripts |
 | `sensitivity_20261126/` | Standalone Python (`extra_review_analyses_20261126.py`) and independent base R (`extra_review_check_20261126.R`) scripts for treatment-arm balance, Rousseeuw silhouette/PC1 geometry, and seven alternative distance/linkage clustering rules |
-| `aggregates/` | Non-identifying aggregate tables (`S1_table.csv`, `S2_table.csv`, `CM025_transition_counts.csv`), verified JSON summaries, and independent R TSV outputs |
+| `sensitivity_20261130/` | Standalone Python (`mentor_review_analyses_20261130.py`) and independent base R (`mentor_review_check_20261130.R`) scripts for full-cohort reproduction metrics, Wilson and paired-table bootstrap 95% CIs, Holm-adjusted Fisher checks, `k = 2–6` silhouette diagnostics, and descriptive unadjusted CheckMate025 OS/PFS sensitivity checks |
+| `aggregates/` | Non-identifying aggregate tables (`S1_table.csv`, `S2_table.csv`, `CM025_transition_counts.csv`), verified JSON summaries (including `mentor_review_aggregate_20261130.json`), and independent R TSV outputs |
 | `SHA256_MANIFEST.tsv` | Exact byte sizes and SHA-256 checksums for every file in this repository |
 
 ## Data Governance & Required Public Inputs
