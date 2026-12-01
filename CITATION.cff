@@ -28,6 +28,8 @@ authors:
     affiliation: "Department of Oncology, Liuzhou Workers' Hospital, Liuzhou, Guangxi, China"
   - family-names: "Qin"
     given-names: "Li"
+    email: "angelandy515@163.com"
+    orcid: "https://orcid.org/0000-0002-5370-2853"
     affiliation: "Department of Oncology, Liuzhou Workers' Hospital, Liuzhou, Guangxi, China"
 license: MIT
 repository-code: "https://github.com/redhack77/CheckMate025-angio-immune-cohort-dependence"
